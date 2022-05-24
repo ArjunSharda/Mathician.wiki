@@ -16,20 +16,20 @@
 #### mathician.factorial
 ##### Related with factorial
 
-#### comb
+#### mathician.comb
 ##### Related to combinations
 
-#### pi
+#### mathician.pi
 ##### Related to PI
 
-#### pow
+#### mathician.pow
 ##### Related to power
 
-#### cos
+#### mathician.cos
 ##### Related to cosign
 
-#### remainder
+#### mathician.remainder
 ##### Related to a remainder
 
-#### radians
+#### mathician.radians
 ##### Related to the SI unit
