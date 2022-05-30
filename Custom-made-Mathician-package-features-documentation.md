@@ -15,9 +15,6 @@
 #### mathician.divide
 ##### Divide function (num1/num2)
 
-#### mathician.squareroot
-##### Square root function (num1/num1)
-
 #### mathician.stringlettercount
 ##### String letter count function, counts how many letters are passed in the string
 
