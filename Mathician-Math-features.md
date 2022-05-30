@@ -7,6 +7,9 @@
 #### mathician.ceil
 ##### Rounds a number up
 
+#### mathician.squareroot
+##### Squareroot for numbers
+
 #### mathician.floor
 ##### Rounds a number down
 
